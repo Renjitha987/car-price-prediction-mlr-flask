@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Car Price Prediction System</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial, Helvetica, sans-serif;
+background: linear-gradient(120deg,#4facfe,#00f2fe);
+height:100vh;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+background: rgba(255,255,255,0.2);
+backdrop-filter: blur(10px);
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:white;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+margin-left:20px;
+font-size:16px;
+}
+
+.nav-links a:hover{
+text-decoration:underline;
+}
+
+/* HERO SECTION */
+
+.hero{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+height:80vh;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+/* BUTTONS */
+
+.btn{
+padding:12px 30px;
+margin:10px;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.login-btn{
+background:white;
+color:#4facfe;
+}
+
+.register-btn{
+background:#ff6b6b;
+color:white;
+}
+
+.btn:hover{
+transform:scale(1.05);
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* FEATURES SECTION */
+
+.features{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:-60px;
+}
+
+.card{
+background:white;
+padding:20px;
+width:250px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card h3{
+color:#333;
+}
+
+.card p{
+color:#666;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">Car Predictor</div>
+
+<div class="nav-links">
+<a href="/">Home</a>
+<a href="/login">Login</a>
+<a href="/register">Register</a>
+</div>
+</div>
+
+
+<div class="hero">
+
+<h1>Car Price Prediction System</h1>
+
+<p>Machine Learning powered system to predict car selling prices</p>
+
+<a href="/login">
+<button class="btn login-btn">Login</button>
+</a>
+
+<a href="/register">
+<button class="btn register-btn">Register</button>
+</a>
+
+</div>
+
+
+<div class="features">
+
+<div class="card">
+<h3>Machine Learning</h3>
+<p>Predict car prices using Multiple Linear Regression.</p>
+</div>
+
+<div class="card">
+<h3>Fast Prediction</h3>
+<p>Get instant results using our ML model.</p>
+</div>
+
+<div class="card">
+<h3>Easy to Use</h3>
+<p>Simple interface for quick predictions.</p>
+</div>
+
+</div>
+
+</body>
+</html>
